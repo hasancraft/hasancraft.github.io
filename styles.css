@@ -100,6 +100,8 @@ html[data-lang="en"] .nav > span[data-lang-block="en"]{display:flex;align-items:
   margin-block:clamp(1.2rem,3vw,1.9rem) 0;
   max-width:22ch;
 }
+html[data-lang="en"] .hero h1{max-width:30ch}
+
 .lede{
   margin-block-start:clamp(1rem,2.4vw,1.5rem);
   max-width:56ch;color:var(--ink-soft);font-size:clamp(1rem,1.5vw,1.16rem);line-height:1.8;
