@@ -178,10 +178,7 @@ html[data-lang="en"] .hero h1{max-width:30ch}
   display:grid;gap:.2rem;padding-block:.7rem;border-block-start:1px solid var(--line);
 }
 .role{font-weight:600;font-size:.95rem}
-.who{
-  justify-self:start;font-size:.74rem;letter-spacing:.06em;color:var(--accent-ink);
-  background:var(--accent-wash);border-radius:999px;padding:.1rem .55rem;
-}
+.out{font-size:.85rem;color:var(--ink-soft)}
 .tools{font-size:.82rem;color:var(--muted)}
 
 /* ---------- work ---------- */
