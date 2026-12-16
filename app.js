@@ -28,7 +28,24 @@
     if (btn) btn.setAttribute('aria-label', LABELS[lang]);
   }
 
+  // Each section exists once per language, so an English anchor has its own id.
+  var SECTION_IDS = { services: 'services-en', contact: 'contact-en' };
+
+  function sectionFor(hash) {
+    var base = String(hash || '').replace(/^#/, '').replace(/-en$/, '');
+    if (!SECTION_IDS[base]) return null;
+    return root.getAttribute('data-lang') === 'en' ? SECTION_IDS[base] : base;
+  }
+
+  function jump() {
+    var id = sectionFor(window.location.hash);
+    if (!id) return;
+    var el = document.getElementById(id);
+    if (el) el.scrollIntoView();
+  }
+
   apply(read() === 'en' ? 'en' : 'ar');
+  jump();
 
   if (btn) {
     btn.addEventListener('click', function () {
@@ -37,6 +54,7 @@
         localStorage.setItem('hasancraft-lang', next);
       } catch (e) {}
       apply(next);
+      jump();
     });
   }
 })();
