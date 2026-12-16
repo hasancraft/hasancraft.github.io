@@ -210,14 +210,14 @@ html[data-lang="en"] .hero h1{max-width:30ch}
 
 /* ---------- contact ---------- */
 .section-contact{background:linear-gradient(180deg,var(--paper) 0%,var(--paper-2) 100%)}
-.reach{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.9rem}
+.reach{list-style:none;margin:clamp(1.8rem,4vw,2.6rem) 0 0;padding:0;display:grid;gap:.9rem}
 .reach li{
   display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.7rem 1rem;
   background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
   padding:1rem 1.2rem;
 }
 .reach-label{font-weight:600;font-size:.95rem;min-width:5.5rem}
-.reach-cta{margin-block-start:clamp(1.8rem,4vw,2.6rem)}
+.reach-cta{margin-block-start:1rem}
 .reach-link{
   font-size:.95rem;color:var(--accent-ink);text-decoration:none;
   border-block-end:1px solid var(--accent-wash);padding-block-end:2px;
