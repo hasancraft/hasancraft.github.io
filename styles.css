@@ -127,7 +127,7 @@ html[data-lang="en"] .hero h1{max-width:30ch}
 }
 
 /* ---------- sections ---------- */
-.section{padding-block:clamp(48px,7vw,88px);border-block-start:1px solid var(--line)}
+.section{padding-block:clamp(48px,7vw,88px);border-block-start:1px solid var(--line);scroll-margin-block-start:5rem}
 .section-num{
   font-family:var(--font-display);font-size:.8rem;font-weight:600;letter-spacing:.16em;
   color:var(--accent);margin-block-end:.6rem;
