@@ -26,3 +26,5 @@ framework, no analytics, no cookies.
 ## Deploy
 
 GitHub Pages, `main` branch, repository root. `strivinglearner.github.io`.
+
+Deployed at https://hasancraft.me/.
