@@ -1,6 +1,6 @@
 # hasancraft
 
-The site for hasancraft, a one-person web workshop. Static HTML, CSS and a
+The site for hasancraft, a small web workshop. Static HTML, CSS and a
 single JavaScript file for the Arabic/English toggle. No build step, no
 framework, no analytics, no cookies.
 
