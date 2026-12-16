@@ -20,16 +20,16 @@ the Arabic sections keep `#services` and `#contact`, the English ones are
 the active language. Adding a section means adding both ids and updating
 `SECTION_IDS` in `app.js`.
 
-## Still open before this goes in front of a buyer
+## Contact
 
-1. **WhatsApp.** The button is in the markup, in both languages, as
-   `<a class="btn btn-primary btn-wa" href="WHATSAPP_LINK" hidden>`. It goes
-   live only when the exact link the owner's own phone produces is pasted in
-   whole (for example `https://wa.me/<digits>`): replace `WHATSAPP_LINK` with
-   that link and drop ` hidden`. Never construct the link from the number.
-2. **Mailbox.** `contact@hasancraft.me` is a `mailto:` link, but the mailbox is
-   still being set up (Zoho on the domain). Nothing on the page may say it is
-   live or promise a reply time until mail actually arrives there.
+- **WhatsApp** is the primary route: `https://wa.me/16813583472`, the button
+  above the email row in both languages. The link came from the owner, whole;
+  never rebuild it from the number.
+- **Email** is the second route: `contact@hasancraft.me` as a `mailto:` link.
+  The mailbox is still being set up (Zoho on the domain), so nothing on the page
+  may say it is live or promise a reply time until mail actually arrives there.
+- Nothing on the page says who answers, or how many people are behind the name.
+  Keep it that way: no headcount, no team claim, no "one person" line.
 
 ## Deploy
 
