@@ -22,9 +22,11 @@ the active language. Adding a section means adding both ids and updating
 
 ## Contact
 
-- **WhatsApp** is the primary route: `https://wa.me/16813583472`, the button
-  above the email row in both languages. The link came from the owner, whole;
-  never rebuild it from the number.
+- **WhatsApp** is the primary route: `https://wa.me/message/7Q2MDLDMYDEUH1`,
+  the button above the email row in both languages. The link came from the
+  owner, whole; never rebuild it from a number. It opens a chat with the
+  account named "Hasan Craft" and does not show the number, which is normal
+  for this form of link.
 - **Email** is the second route: `contact@hasancraft.me` as a `mailto:` link.
   The mailbox is still being set up (Zoho on the domain), so nothing on the page
   may say it is live or promise a reply time until mail actually arrives there.
