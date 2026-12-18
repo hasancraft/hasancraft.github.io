@@ -207,6 +207,9 @@ html[data-lang="en"] .hero h1{max-width:30ch}
   text-decoration:none;border-block-end:1px solid currentColor;padding-block-end:2px;
 }
 .work-link:hover{color:var(--ink)}
+/* an item with no screenshot spans the row instead of leaving a hole */
+.work .work-item.no-thumb{grid-template-columns:1fr}
+.work .work-item.no-thumb .work-body{max-width:66ch}
 
 /* ---------- contact ---------- */
 .section-contact{background:linear-gradient(180deg,var(--paper) 0%,var(--paper-2) 100%)}

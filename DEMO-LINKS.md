@@ -1,8 +1,8 @@
 # Work links
 
-Not linked from the site. These are the pages to hand over in a message when a
-client asks to see something built. Each line says what the page actually does,
-so a link can be sent with one honest sentence.
+These are also listed in the English work section of the site (`#work-en`). Each
+line says what the page actually does, so a link can be sent with one honest
+sentence.
 
 ## Restaurant menu, Arabic RTL
 

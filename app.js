@@ -29,7 +29,7 @@
   }
 
   // Each section exists once per language, so an English anchor has its own id.
-  var SECTION_IDS = { services: 'services-en', contact: 'contact-en' };
+  var SECTION_IDS = { services: 'services-en', work: 'work-en', contact: 'contact-en' };
 
   function sectionFor(hash) {
     var base = String(hash || '').replace(/^#/, '').replace(/-en$/, '');
@@ -41,6 +41,15 @@
     var id = sectionFor(window.location.hash);
     if (!id) return;
     var el = document.getElementById(id);
+    if (!el) {
+      // The section exists only in English (the work section), so show English
+      // and go there rather than leaving the click doing nothing.
+      apply('en');
+      try {
+        localStorage.setItem('hasancraft-lang', 'en');
+      } catch (e) {}
+      el = document.getElementById(SECTION_IDS[String(window.location.hash || '').replace(/^#/, '').replace(/-en$/, '')]);
+    }
     if (el) el.scrollIntoView();
   }
 
