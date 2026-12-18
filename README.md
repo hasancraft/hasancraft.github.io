@@ -25,14 +25,16 @@ Rules for this section: never call anything a demo in visible copy, never imply 
 client commissioned it, and never list something that is not live. Screenshots
 live in `assets/work-*.jpg` at 800x600.
 
-The Arabic side has no work section. Its nav carries `الأعمال (EN)`, which lands
-on the English section through the hash mapping in `app.js`.
+The Arabic side carries the same seven items as `#work`, written in his register
+rather than translated line for line: `ما بنته الورشة`. Both navs link to their
+own language's section (`#work` and `#work-en`), so nobody is sent to the other
+language to see the work.
 
 ## Language anchors
 
 Every section exists twice, once per language, so the ids must stay unique:
-the Arabic sections keep `#services` and `#contact`, the English ones are
-`#services-en`, `#work-en` and `#contact-en`. `app.js` maps an incoming hash to the id for
+the Arabic sections keep `#services`, `#work` and `#contact`, the English ones
+are `#services-en`, `#work-en` and `#contact-en`. `app.js` maps an incoming hash to the id for
 the active language. Adding a section means adding both ids and updating
 `SECTION_IDS` in `app.js`.
 
