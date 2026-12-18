@@ -48,6 +48,14 @@
       try {
         localStorage.setItem('hasancraft-lang', 'en');
       } catch (e) {}
+      // Keep the address bar honest, so a reload shows what is on screen.
+      try {
+        var url = new URL(window.location.href);
+        if (url.searchParams.has('lang')) {
+          url.searchParams.set('lang', 'en');
+          window.history.replaceState(null, '', url.toString());
+        }
+      } catch (e) {}
       el = document.getElementById(SECTION_IDS[String(window.location.hash || '').replace(/^#/, '').replace(/-en$/, '')]);
     }
     if (el) el.scrollIntoView();
@@ -55,6 +63,10 @@
 
   apply(read() === 'en' ? 'en' : 'ar');
   jump();
+
+  // Nav links change the hash; jump() decides which language that section
+  // lives in and takes you there.
+  window.addEventListener('hashchange', jump);
 
   if (btn) {
     btn.addEventListener('click', function () {
