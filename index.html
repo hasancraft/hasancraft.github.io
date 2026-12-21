@@ -17,6 +17,37 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script>
+// Language before first paint, so nobody sees Arabic flash and then flip.
+// Order: ?lang= , then the stored choice, then the browser's language,
+// then the served default (Arabic). app.js reads the same order.
+(function () {
+  var lang = 'ar';
+  try {
+    var param = new URLSearchParams(window.location.search).get('lang');
+    var stored = null;
+    try { stored = localStorage.getItem('hasancraft-lang'); } catch (e) {}
+    if (param === 'ar' || param === 'en') {
+      lang = param;
+    } else if (stored === 'ar' || stored === 'en') {
+      lang = stored;
+    } else {
+      var tags = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
+      for (var i = 0; i < tags.length; i++) {
+        var primary = String(tags[i] || '').toLowerCase().split('-')[0];
+        if (primary) { lang = primary === 'ar' ? 'ar' : 'en'; break; }
+      }
+    }
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute('data-lang', lang);
+  root.setAttribute('lang', lang);
+  root.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+  document.title = lang === 'en'
+    ? 'hasancraft — a small web workshop'
+    : 'hasancraft — ورشة ويب صغيرة';
+})();
+</script>
 </head>
 <body>
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>

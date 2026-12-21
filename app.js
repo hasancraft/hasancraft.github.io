@@ -10,14 +10,26 @@
     en: 'التبديل إلى العربية'
   };
 
+  // The browser's own language decides when nobody has chosen one:
+  // Arabic for an Arabic browser, English for anything else. The inline
+  // script in the head runs the same order before first paint.
+  function browserLang() {
+    var tags = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
+    for (var i = 0; i < tags.length; i++) {
+      var primary = String(tags[i] || '').toLowerCase().split('-')[0];
+      if (primary) return primary === 'ar' ? 'ar' : 'en';
+    }
+    return 'ar';
+  }
+
   function read() {
     var param = new URLSearchParams(window.location.search).get('lang');
     if (param === 'ar' || param === 'en') return param;
     try {
-      return localStorage.getItem('hasancraft-lang');
-    } catch (e) {
-      return null;
-    }
+      var stored = localStorage.getItem('hasancraft-lang');
+      if (stored === 'ar' || stored === 'en') return stored;
+    } catch (e) {}
+    return browserLang();
   }
 
   function apply(lang) {
