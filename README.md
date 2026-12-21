@@ -12,6 +12,21 @@ framework, no analytics, no cookies.
 - `favicon.svg`
 - `assets/` — sample screenshots, not used by the page.
 
+## Which language opens first
+
+Order: `?lang=ar` or `?lang=en`, then the stored choice in `localStorage`,
+then the browser's own language (Arabic for an Arabic browser, English for
+anything else), then the served default, which is Arabic. The head runs a
+small inline script that sets `data-lang`, `lang` and `dir` before first
+paint, so an English visitor never sees Arabic and then a flip; `app.js`
+reads the same order. The toggle writes `localStorage` as before and beats
+the browser from then on. `app.js` carries `?v=` in `index.html`, so a cached
+old copy cannot pair with new HTML; bump it when `app.js` changes.
+
+The served HTML is still Arabic: `title`, `meta description`, `og:*` and the
+canonical are Arabic in the source, and scripts cannot change what crawlers
+and link previews read. That is a separate decision, not a bug in the toggle.
+
 ## The work section
 
 The English side has a `#work-en` section listing what has actually been built:
