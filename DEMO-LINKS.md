@@ -32,7 +32,7 @@ sentence.
 
 - Perfume brand page: https://hasancraft.me/abeer-perfume-demo/
   (https://github.com/hasancraft/abeer-perfume-demo)
-- Product landing page: https://hasancraft.me/daftari-landing/v2/
+- Product landing page: https://hasancraft.me/daftari-landing/
   (https://github.com/hasancraft/daftari-landing)
 
 Screenshots of the first three are in `assets/`, unused by the page now.
