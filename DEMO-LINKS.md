@@ -6,7 +6,7 @@ sentence.
 
 ## Restaurant menu, Arabic RTL
 
-- Live: https://beit-elful-site.pages.dev/
+- Live: https://hasancraft.me/beit-elful-demo/
 - Code: https://github.com/hasancraft/beit-elful-demo
 - What it does: a fuul and ta'meya menu where every dish has a quantity
   stepper, and the whole order leaves as one prepared WhatsApp message with
