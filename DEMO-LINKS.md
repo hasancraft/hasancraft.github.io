@@ -14,14 +14,14 @@ sentence.
 
 ## Clinic booking, Arabic RTL
 
-- Live: https://clinic-booking-site.pages.dev/
+- Live: https://hasancraft.me/clinic-booking-site/
 - Code: https://github.com/hasancraft/clinic-booking-site
 - What it does: the visitor picks a service, then a day and a time, then leaves
   their details. Each step checks its own input before the next one opens.
 
 ## Supermarket price search and barcode, Arabic RTL
 
-- Live: https://shop-scanner-app.pages.dev/
+- Live: https://hasancraft.me/shop-scanner-app/
 - Code: https://github.com/hasancraft/shop-scanner-app
 - API: https://github.com/hasancraft/shop-scanner-api
 - What it does: search a price list by name, or point the camera at a barcode
@@ -30,9 +30,9 @@ sentence.
 
 ## Two more, if the first three do not fit the brief
 
-- Perfume brand page: https://abeer-perfume-demo.pages.dev/
+- Perfume brand page: https://hasancraft.me/abeer-perfume-demo/
   (https://github.com/hasancraft/abeer-perfume-demo)
-- Product landing page: https://daftari-landing.pages.dev/
+- Product landing page: https://hasancraft.me/daftari-landing/v2/
   (https://github.com/hasancraft/daftari-landing)
 
 Screenshots of the first three are in `assets/`, unused by the page now.
