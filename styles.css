@@ -207,6 +207,8 @@ html[data-lang="en"] .hero h1{max-width:30ch}
   text-decoration:none;border-block-end:1px solid currentColor;padding-block-end:2px;
 }
 .work-link:hover{color:var(--ink)}
+/* two links on one work item: the live page and its code */
+.work-links{display:flex;flex-wrap:wrap;gap:.35rem 1.2rem;margin:0}
 /* an item with no screenshot spans the row instead of leaving a hole */
 .work .work-item.no-thumb{grid-template-columns:1fr}
 .work .work-item.no-thumb .work-body{max-width:66ch}
@@ -246,6 +248,7 @@ html[data-lang="en"] .hero h1{max-width:30ch}
 .foot-brand{margin:0;font-family:var(--font-display);font-weight:700;font-size:.98rem}
 .foot-year{color:var(--muted);font-weight:400;font-size:.84rem;font-family:var(--font-body)}
 .foot-note{margin:0;color:var(--muted);font-size:.84rem}
+.foot-note a{color:var(--accent-ink);text-decoration:none;border-block-end:1px solid currentColor}
 
 /* ---------- wider screens ---------- */
 @media (max-width:560px){

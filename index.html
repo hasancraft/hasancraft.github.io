@@ -131,7 +131,8 @@
           <ul class="ticks">
             <li>تشخيص بالمشاهدة قبل أي تعديل</li>
             <li>عمل على فرع في مستودعك، بتغييرات صغيرة</li>
-            <li>اختبار للجزء الذي أُصلح</li>
+            <li>اختبار يفشل قبل التغيير وينجح بعده</li>
+            <li>شرح قصير لما كان الخطأ فعلًا، حتى لا يعود</li>
           </ul>
         </li>
         <li class="card">
@@ -147,13 +148,35 @@
       </ol>
 
       <div class="bench">
+        <h3>ثلاثة أنواع من الإصلاح</h3>
+        <p>كل واحد يبدأ بعَرَض تصفه في سطر، وينتهي بتغيير تراه.</p>
+        <ul class="roles">
+          <li>
+            <span class="role">React</span>
+            <span class="out">حالة تصل بعد الرسم، وتأثير يعمل مرتين، وزر يبدو حيًّا ولا يفعل شيئًا. أتتبّع المشكلة إلى مصدرها وأُصلح السبب بدل أن أرقّع حوله.</span>
+            <span class="tools">حالة قديمة · تأثيرات معطوبة · قوائم تختلّ حين تتأخر البيانات · معالجات نقر لا تعمل</span>
+          </li>
+          <li>
+            <span class="role">التصميم والنماذج</span>
+            <span class="out">أعمدة تتراكب، ونص يخرج عن الحافة، وأزرار أصغر من أن تُلمس، ونموذج بلا عناوين ولا رسائل خطأ. أعيد بناءه عند نقاط الانكسار الحقيقية وأجرّبه على شاشة حقيقية.</span>
+            <span class="tools">تجاوب تحت 400 بكسل · عناوين الحقول ورسائل الخطأ وحفظ ما كُتب · الوصول من لوحة المفاتيح وحجم أهداف اللمس</span>
+          </li>
+          <li>
+            <span class="role">Rails</span>
+            <span class="out">غالبًا استعلام داخل حلقة، أو قائمة تحمّل جدولًا لا تعرضه. أقيس أولًا، ثم أغيّر الاستعلام أو أضيف الفهرس، لا الكود المحيط به.</span>
+            <span class="tools">استعلامات N+1 والتحميل المسبق · فهارس للتصفية التي تستخدمها فعلًا · عروض تعرض أقل</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="bench">
         <h3>كيف يُقسَّم العمل</h3>
         <p>ثلاث مراحل: الواجهة، والخلفية، والتسليم. لكل مرحلة مخرج تراه قبل الانتقال إلى التي بعدها، وما يخرج به كل دور مكتوب تحته.</p>
         <p>المشروع الذي لا يحتاج خلفية يتوقف عند المرحلة الأولى. وفي النهاية تصلك الملفات والمستودع، وينتقل النطاق إلى اسمك.</p>
         <ul class="roles">
-          <li><span class="role">الواجهة</span><span class="out">صفحة تعمل على الهاتف، بعربية من اليمين إلى اليسار</span><span class="tools">HTML · CSS · JavaScript · React</span></li>
+          <li><span class="role">الواجهة</span><span class="out">صفحة تعمل على الهاتف، بعربية من اليمين إلى اليسار</span><span class="tools">HTML · CSS · JavaScript · React · Tailwind</span></li>
           <li><span class="role">الخلفية</span><span class="out">بيانات وطلبات، إن كان المشروع يحتاجها</span><span class="tools">Rails · PostgreSQL</span></li>
-          <li><span class="role">التسليم</span><span class="out">ملفات ومستودع، ونطاق باسمك</span><span class="tools">من تصميم إلى صفحة · نشر</span></li>
+          <li><span class="role">التسليم</span><span class="out">ملفات ومستودع، ونطاق باسمك</span><span class="tools">Git · Docker · من تصميم إلى صفحة · نشر</span></li>
         </ul>
       </div>
     </div>
@@ -177,7 +200,10 @@
             <p>قائمة فول وطعمية، لكل طبق زر زيادة ونقصان، والطلب كله يخرج رسالة واتساب واحدة جاهزة فيها الأسماء والكميات والأسعار.</p>
             <p>لمطاعم صغيرة تستقبل الطلبات على واتساب وتعيد كتابتها بيدها. والشيء المهم فيها: لا سلة على خادم ولا شيء يجب أن يبقى يعمل، لأن الرسالة نفسها هي الطلب.</p>
             <p class="chips"><span>HTML · CSS · JS</span><span>واتساب</span><span>يبدأ من الهاتف</span></p>
-            <a class="work-link" href="https://hasancraft.me/beit-elful-demo/" target="_blank" rel="noopener">افتح الموقع <span aria-hidden="true">↗</span></a>
+            <p class="work-links">
+              <a class="work-link" href="https://hasancraft.me/beit-elful-demo/" target="_blank" rel="noopener">افتح الموقع <span aria-hidden="true">↗</span></a>
+              <a class="work-link" href="https://github.com/hasancraft/beit-elful-demo" target="_blank" rel="noopener">الكود <span aria-hidden="true">↗</span></a>
+            </p>
           </div>
         </li>
 
@@ -191,7 +217,10 @@
             <p>ثلاث خطوات: الخدمة، ثم اليوم والوقت، ثم بيانات صاحب الموعد. وكل خطوة تتحقق من مدخلها قبل أن تُفتح التي بعدها.</p>
             <p>لعيادات تحجز المواعيد على الهاتف اليوم. والشيء المهم: لا يمكن لأحد أن يصل إلى آخر النموذج بموعد لا تستطيع العيادة الالتزام به، لأن الخطوات السابقة ترفض المدخل الخاطئ بدل أن تمرره.</p>
             <p class="chips"><span>حجز على ثلاث خطوات</span><span>تحقق من المدخلات</span><span>يبدأ من الهاتف</span></p>
-            <a class="work-link" href="https://hasancraft.me/clinic-booking-site/" target="_blank" rel="noopener">افتح الموقع <span aria-hidden="true">↗</span></a>
+            <p class="work-links">
+              <a class="work-link" href="https://hasancraft.me/clinic-booking-site/" target="_blank" rel="noopener">افتح الموقع <span aria-hidden="true">↗</span></a>
+              <a class="work-link" href="https://github.com/hasancraft/clinic-booking-site" target="_blank" rel="noopener">الكود <span aria-hidden="true">↗</span></a>
+            </p>
           </div>
         </li>
 
@@ -205,7 +234,24 @@
             <p>ابحث في قائمة الأسعار بالاسم، أو وجّه الكاميرا إلى الباركود فتحصل على المنتج وسعره والمخزون.</p>
             <p>لبقالات تُسأل طوال اليوم: بكم هذا؟ والشيء المهم: المسح يعمل داخل المتصفح، فلا تطبيق يُثبَّت ولا صورة تغادر الهاتف، وخلفه واجهة برمجية بـ Rails وPostgreSQL تغذي الأسعار.</p>
             <p class="chips"><span>مسح الباركود في المتصفح</span><span>Rails</span><span>PostgreSQL</span></p>
-            <a class="work-link" href="https://hasancraft.me/shop-scanner-app/" target="_blank" rel="noopener">افتح الموقع <span aria-hidden="true">↗</span></a>
+            <p class="work-links">
+              <a class="work-link" href="https://hasancraft.me/shop-scanner-app/" target="_blank" rel="noopener">افتح الموقع <span aria-hidden="true">↗</span></a>
+              <a class="work-link" href="https://github.com/hasancraft/shop-scanner-app" target="_blank" rel="noopener">الكود <span aria-hidden="true">↗</span></a>
+            </p>
+          </div>
+        </li>
+
+        <li class="work-item no-thumb">
+          <div class="work-body">
+            <p class="work-tag">واجهة برمجية · Ruby on Rails وPostgreSQL</p>
+            <h3>واجهة سوبرماركت الأمل البرمجية</h3>
+            <p>الـAPI خلف تطبيق السوبرماركت: واجهة JSON للقراءة فقط للمنتجات والباركودات، ولوحة إدارة محمية بكلمة مرور لإضافة المخزون وتعديله.</p>
+            <p>الشيء المهم: الأسعار تأتي من قاعدة بيانات PostgreSQL في الإنتاج، لا من قائمة مكتوبة داخل الصفحة. والاستضافة على طبقة مجانية، فقد يستغرق أول طلب بعد سكون ثوانٍ.</p>
+            <p class="chips"><span>Rails</span><span>PostgreSQL</span><span>JSON</span><span>لوحة إدارة</span></p>
+            <p class="work-links">
+              <a class="work-link" href="https://shop-scanner-api.onrender.com/api/products?q=" target="_blank" rel="noopener">واجهة JSON <span aria-hidden="true">↗</span></a>
+              <a class="work-link" href="https://github.com/hasancraft/shop-scanner-api" target="_blank" rel="noopener">الكود <span aria-hidden="true">↗</span></a>
+            </p>
           </div>
         </li>
 
@@ -219,7 +265,10 @@
             <p>صفحة واحدة لأربعة عطور، لكل عطر زر طلب يفتح رسالة واتساب تسمي العبوة، مع عرض على عبوتين.</p>
             <p>لماركات صغيرة تبيع عبر إنستغرام وواتساب. والشيء المهم: الكتالوج كله صفحة ثابتة، فلا شيء يُستضاف غير ملفات، ولا شيء يجب أن يبقى يعمل.</p>
             <p class="chips"><span>كتالوج ثابت</span><span>طلب على واتساب</span><span>مكتوب بيد</span></p>
-            <a class="work-link" href="https://hasancraft.me/abeer-perfume-demo/" target="_blank" rel="noopener">افتح الموقع <span aria-hidden="true">↗</span></a>
+            <p class="work-links">
+              <a class="work-link" href="https://hasancraft.me/abeer-perfume-demo/" target="_blank" rel="noopener">افتح الموقع <span aria-hidden="true">↗</span></a>
+              <a class="work-link" href="https://github.com/hasancraft/abeer-perfume-demo" target="_blank" rel="noopener">الكود <span aria-hidden="true">↗</span></a>
+            </p>
           </div>
         </li>
 
@@ -233,7 +282,10 @@
             <p>صفحة تعريف بتطبيق محاسبة صغير: فواتير، وما على العملاء من دين، وتقرير ربح لليوم.</p>
             <p>لصاحب محل يقرر إن كان التطبيق يناسب محله. والشيء المهم: الصفحة مكتوبة كحجة لا كقائمة مزايا، وكل قسم فيها يجيب عن سؤال يطرحه صاحب المحل فعلًا، من «بدون بطاقة بنكية» إلى «أين تذهب بياناتي».</p>
             <p class="chips"><span>صفحة منتج</span><span>نص يعالج الاعتراضات</span><span>يبدأ من الهاتف</span></p>
-            <a class="work-link" href="https://hasancraft.me/daftari-landing/" target="_blank" rel="noopener">افتح الموقع <span aria-hidden="true">↗</span></a>
+            <p class="work-links">
+              <a class="work-link" href="https://hasancraft.me/daftari-landing/" target="_blank" rel="noopener">افتح الموقع <span aria-hidden="true">↗</span></a>
+              <a class="work-link" href="https://github.com/hasancraft/daftari-landing" target="_blank" rel="noopener">الكود <span aria-hidden="true">↗</span></a>
+            </p>
           </div>
         </li>
 
@@ -343,7 +395,8 @@
           <ul class="ticks">
             <li>Diagnosis first, before any edit</li>
             <li>Work on a branch in your repository, in small commits</li>
-            <li>A test for the part that was fixed</li>
+            <li>A test that fails before the change and passes after it</li>
+            <li>A short note on what was actually wrong, so it does not come back</li>
           </ul>
         </li>
         <li class="card">
@@ -359,13 +412,35 @@
       </ol>
 
       <div class="bench">
+        <h3>Three kinds of fix</h3>
+        <p>Each one starts with a symptom you can describe in a sentence and ends with a change you can see.</p>
+        <ul class="roles">
+          <li>
+            <span class="role">React</span>
+            <span class="out">State that arrives after the render, an effect that fires twice, a button that looks alive and does nothing. I trace it to the source and fix the cause instead of patching around it.</span>
+            <span class="tools">stale state · broken effects · lists that misbehave when data is late · click handlers that never fire</span>
+          </li>
+          <li>
+            <span class="role">Layout and forms</span>
+            <span class="out">Columns that overlap, text that runs off the edge, buttons too small to hit, a form with no labels and no error messages. I rebuild it at the breakpoints that actually break, and check it on a real screen.</span>
+            <span class="tools">responsive below 400px · form labels, errors and keeping typed input · keyboard focus and tap targets</span>
+          </li>
+          <li>
+            <span class="role">Rails</span>
+            <span class="out">Usually a query run inside a loop, or a list loading a table it never shows. I measure first, then change the query or add the index, not the code wrapped around it.</span>
+            <span class="tools">N+1 queries and eager loading · indexes for the filters you actually use · views that render less</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="bench">
         <h3>How the work is divided</h3>
         <p>Three stages: interface, back end, delivery. Each stage has an output you see before the next one starts, and what each role produces is written under it.</p>
         <p>A project that needs no back end stops after the first stage. At the end the files and the repository reach you, and the domain is moved into your name.</p>
         <ul class="roles">
-          <li><span class="role">Front end</span><span class="out">a page that works on a phone, with the Arabic set right to left</span><span class="tools">HTML · CSS · JavaScript · React</span></li>
+          <li><span class="role">Front end</span><span class="out">a page that works on a phone, with the Arabic set right to left</span><span class="tools">HTML · CSS · JavaScript · React · Tailwind</span></li>
           <li><span class="role">Back end</span><span class="out">data and orders, when the project needs them</span><span class="tools">Rails · PostgreSQL</span></li>
-          <li><span class="role">Delivery</span><span class="out">files and repository, and the domain in your name</span><span class="tools">design → page · publish</span></li>
+          <li><span class="role">Delivery</span><span class="out">files and repository, and the domain in your name</span><span class="tools">Git · Docker · design → page · publish</span></li>
         </ul>
       </div>
     </div>
@@ -389,7 +464,10 @@
             <p>A fuul and ta'meya menu where every dish has a quantity stepper, and the whole order leaves as one prepared WhatsApp message with the names, the quantities and the prices.</p>
             <p>For small restaurants that already take orders on WhatsApp and retype them by hand. The interesting part: there is no cart on a server and nothing to keep running, because the message itself is the order.</p>
             <p class="chips"><span>HTML · CSS · JS</span><span>WhatsApp</span><span>phone first</span></p>
-            <a class="work-link" href="https://hasancraft.me/beit-elful-demo/" target="_blank" rel="noopener">Open the site <span aria-hidden="true">↗</span></a>
+            <p class="work-links">
+              <a class="work-link" href="https://hasancraft.me/beit-elful-demo/" target="_blank" rel="noopener">Open the site <span aria-hidden="true">↗</span></a>
+              <a class="work-link" href="https://github.com/hasancraft/beit-elful-demo" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+            </p>
           </div>
         </li>
 
@@ -403,7 +481,10 @@
             <p>Three steps: the service, then the day and the time, then the visitor's details. Each step checks its own input before the next one opens.</p>
             <p>For clinics that book appointments by phone today. The interesting part: nobody can reach the end of the form with a booking the clinic cannot keep, because the earlier steps refuse bad input instead of passing it along.</p>
             <p class="chips"><span>three-step booking</span><span>input checks</span><span>phone first</span></p>
-            <a class="work-link" href="https://hasancraft.me/clinic-booking-site/" target="_blank" rel="noopener">Open the site <span aria-hidden="true">↗</span></a>
+            <p class="work-links">
+              <a class="work-link" href="https://hasancraft.me/clinic-booking-site/" target="_blank" rel="noopener">Open the site <span aria-hidden="true">↗</span></a>
+              <a class="work-link" href="https://github.com/hasancraft/clinic-booking-site" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+            </p>
           </div>
         </li>
 
@@ -417,7 +498,24 @@
             <p>Search the price list by name, or point the camera at a barcode and get the product, the price and the stock back.</p>
             <p>For grocery shops that answer "how much is this?" all day. The interesting part: the scan runs inside the browser, so there is no app to install and no photo leaves the phone, while a Rails and PostgreSQL API behind it feeds the prices.</p>
             <p class="chips"><span>barcode in the browser</span><span>Rails API</span><span>PostgreSQL</span></p>
-            <a class="work-link" href="https://hasancraft.me/shop-scanner-app/" target="_blank" rel="noopener">Open the site <span aria-hidden="true">↗</span></a>
+            <p class="work-links">
+              <a class="work-link" href="https://hasancraft.me/shop-scanner-app/" target="_blank" rel="noopener">Open the site <span aria-hidden="true">↗</span></a>
+              <a class="work-link" href="https://github.com/hasancraft/shop-scanner-app" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+            </p>
+          </div>
+        </li>
+
+        <li class="work-item no-thumb">
+          <div class="work-body">
+            <p class="work-tag">API · Ruby on Rails and PostgreSQL</p>
+            <h3>The API behind the supermarket</h3>
+            <p>The API behind the supermarket app: a read-only JSON API for products and barcodes, plus a password-protected admin dashboard for adding and editing stock.</p>
+            <p>The interesting part: the prices come from a PostgreSQL database in production, not a list written into the page. It runs on a free hosting tier, so the first request after a quiet spell can take a few seconds.</p>
+            <p class="chips"><span>Rails</span><span>PostgreSQL</span><span>JSON</span><span>admin dashboard</span></p>
+            <p class="work-links">
+              <a class="work-link" href="https://shop-scanner-api.onrender.com/api/products?q=" target="_blank" rel="noopener">JSON endpoint <span aria-hidden="true">↗</span></a>
+              <a class="work-link" href="https://github.com/hasancraft/shop-scanner-api" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+            </p>
           </div>
         </li>
 
@@ -431,7 +529,10 @@
             <p>One page for four perfumes, each with an order button that opens a WhatsApp message already naming the bottle, plus an offer for buying two.</p>
             <p>For small brands that sell through Instagram and WhatsApp. The interesting part: the whole catalogue is a static page, so there is nothing to host beyond files and nothing to keep alive.</p>
             <p class="chips"><span>static catalogue</span><span>WhatsApp order</span><span>hand-written</span></p>
-            <a class="work-link" href="https://hasancraft.me/abeer-perfume-demo/" target="_blank" rel="noopener">Open the site <span aria-hidden="true">↗</span></a>
+            <p class="work-links">
+              <a class="work-link" href="https://hasancraft.me/abeer-perfume-demo/" target="_blank" rel="noopener">Open the site <span aria-hidden="true">↗</span></a>
+              <a class="work-link" href="https://github.com/hasancraft/abeer-perfume-demo" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+            </p>
           </div>
         </li>
 
@@ -445,7 +546,10 @@
             <p>A landing page for an accounting app made for small shops: invoices, what customers owe, and a profit report for the day.</p>
             <p>For a shop owner deciding whether the product fits their shop. The interesting part: it is written as an argument rather than a feature list, and each section answers something the owner would actually ask, from "no bank card" to "where does my data go".</p>
             <p class="chips"><span>product page</span><span>objection-led copy</span><span>phone first</span></p>
-            <a class="work-link" href="https://hasancraft.me/daftari-landing/" target="_blank" rel="noopener">Open the site <span aria-hidden="true">↗</span></a>
+            <p class="work-links">
+              <a class="work-link" href="https://hasancraft.me/daftari-landing/" target="_blank" rel="noopener">Open the site <span aria-hidden="true">↗</span></a>
+              <a class="work-link" href="https://github.com/hasancraft/daftari-landing" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+            </p>
           </div>
         </li>
 
@@ -510,6 +614,8 @@
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <p class="foot-brand"><span class="brand-name">hasancraft</span> <span class="foot-year">© 2026</span></p>
+    <p class="foot-note" data-lang-block="ar">Rails وReact، وما بينهما من إصلاحات. متاح لأعمال صغيرة محدّدة بوضوح. الشغل على <a href="https://github.com/hasancraft" target="_blank" rel="noopener" dir="ltr">github.com/hasancraft</a>.</p>
+    <p class="foot-note" data-lang-block="en">Rails, React and the fixes in between. Available for small, clearly scoped jobs. The code is on <a href="https://github.com/hasancraft" target="_blank" rel="noopener">github.com/hasancraft</a>.</p>
     <p class="foot-note" data-lang-block="ar">هذه الصفحة بلا تتبع وبلا ملفات تعريف ارتباط.</p>
     <p class="foot-note" data-lang-block="en">This page has no tracking and no cookies.</p>
   </div>
