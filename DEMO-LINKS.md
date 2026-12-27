@@ -28,6 +28,15 @@ sentence.
   and get the product, price and stock back. Scanning runs in the browser with
   no app install; a Rails and PostgreSQL API behind it feeds the prices.
 
+## The API behind the supermarket, Rails and PostgreSQL
+
+- Live: https://shop-scanner-api.onrender.com/api/products?q=
+- Code: https://github.com/hasancraft/shop-scanner-api
+- What it does: a read-only JSON API for products and barcodes, plus a
+  password-protected admin dashboard for adding and editing stock. Postgres in
+  production; free hosting tier, so the first request after a quiet spell can
+  take a few seconds.
+
 ## Two more, if the first three do not fit the brief
 
 - Perfume brand page: https://hasancraft.me/abeer-perfume-demo/
@@ -35,4 +44,5 @@ sentence.
 - Product landing page: https://hasancraft.me/daftari-landing/
   (https://github.com/hasancraft/daftari-landing)
 
-Screenshots of the first three are in `assets/`, unused by the page now.
+Screenshots for every item except the API and the automations are in `assets/`
+and are shown in the work section.

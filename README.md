@@ -10,7 +10,7 @@ framework, no analytics, no cookies.
 - `styles.css` — all styling, logical properties throughout so RTL and LTR share one sheet.
 - `app.js` — language toggle, remembers the choice in `localStorage`.
 - `favicon.svg`
-- `assets/` — sample screenshots, not used by the page.
+- `assets/` — one screenshot per work item, 800x600, shown in the work section.
 
 ## Which language opens first
 
@@ -30,11 +30,15 @@ and link previews read. That is a separate decision, not a bug in the toggle.
 ## The work section
 
 The English side has a `#work-en` section listing what has actually been built:
-Beit El-Ful, Elite Dental Clinic, Supermarket Al-Amal, Abeer Al-Molouk, Daftari,
-Game Studio Idle, and the automation flows. Each item gives what it does, who it
+Beit El-Ful, Elite Dental Clinic, Supermarket Al-Amal, the API behind it, Abeer
+Al-Molouk, Daftari, Game Studio Idle, and the automation flows. Each item gives what it does, who it
 is for, the one interesting part, and a link to the live thing. Arabic-only
 projects say so in their tag. There is no screenshot for the automations, because
 there is nothing public to show yet; that item spans the row instead.
+
+Each item carries its live link and, where the repository is public, a code link
+next to it. The API item has no screenshot, so it spans the row like the
+automations item.
 
 Rules for this section: never call anything a demo in visible copy, never imply a
 client commissioned it, and never list something that is not live. Screenshots
@@ -52,6 +56,21 @@ the Arabic sections keep `#services`, `#work` and `#contact`, the English ones
 are `#services-en`, `#work-en` and `#contact-en`. `app.js` maps an incoming hash to the id for
 the active language. Adding a section means adding both ids and updating
 `SECTION_IDS` in `app.js`.
+
+## The fix block
+
+Under the four service cards sits `Three kinds of fix` / `ثلاثة أنواع من الإصلاح`,
+built with the same `.bench` and `.roles` markup as the work-division block below
+it: React, layout and forms, Rails, each with the symptoms and the list of what
+gets fixed. It carries the detail that used to live on the old portfolio page
+(me.strivinglearner.systems, retired 27 December 2026), which is the only part of
+that page this site did not already have.
+
+## Footer
+
+The footer carries the one-line position: Rails and React, the fixes in between,
+available for small clearly scoped jobs, and the code on github.com/hasancraft.
+It is the only place the site names the stack as an identity rather than a service.
 
 ## Contact
 
